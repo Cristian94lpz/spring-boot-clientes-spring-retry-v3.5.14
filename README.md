@@ -545,6 +545,35 @@ recibira solicitudes con la baseUrl (host:puerto) definida en su creacion. El cl
 hacer una solicitud al servidor WireMock (especificando un protocolo y el nombre o direccion host de WireMock).
 Se configura en el servidor WireMock el stub que coincida con una url relativa determinada.
 
+# Git
+
+## Tipos de confirmacion
+
+* **feat**: confirmacion que anade una nueva caracteristica
+* **fix**: confirmacion que corrige un error
+* **refactor**: codigo refactorizado que no corrige un error ni añade una funcion, sino que reescribe/reestructura el codigo
+* **chore**: cambios que no estan relacionados con una correccion o caracteristica y que no modifican los
+  archivos src o test; confirmaciones diversas (actualizar dependencias o modificar el archivo .gitignore, etc)
+* **perf**: confirmaciones orientadas a mejorar el rendimiento
+* **ci**: confirmaciones relacionadas con la integracion continua
+* **ops**: confirmaciones que afectan a componentes operativos como infraestructura, despliegue, copias de seguridad, recuperacion, etc
+* **build**: cambios que afectan al sistema de compilacion, herramienta de compilacion, canalizacion de CI, dependencias, version, etc
+* **docs**: confimaciones que afectan a la documentacion, como el archivo README
+* **style**: cambios que no afectan el significado del codigo, probablemente relacionados con el formato del codigo,
+  como espacios en blanco, puntos y comas faltantes, etc
+* **revert**: revierte una confirmacion anterior
+* **test**: confirmaciones que añaden pruebas faltantes o corrigen pruebas existentes
+
+## Sintaxis
+```
+    <tipo> [(contexto opcional)] : descripcion
+``` 
+Ejemplo:
+```
+    fix(auth): correccion en la validacion de password
+```
+
+
 
 
 
